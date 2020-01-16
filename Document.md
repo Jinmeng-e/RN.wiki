@@ -2,7 +2,6 @@
 ## About this project
 - Todo list
 	- Network
-		- login
 		- downloading file and parse all data/ save data
 		- show data list
 		- collect selected infomation to DB?
