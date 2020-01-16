@@ -11,10 +11,10 @@
 ## Details
 - intro
 - about us
-	- scroll [Profile Item](##profile_item) list
+	- scroll [Profile Item](#profile_item) list
 	- show / hide detail of item
 - what we do
-	- scroll [Project Item](##project_item) list
+	- scroll [Project Item](#project_item) list
 	- show / hide detail of item
 - contect
 	- send e-mail
