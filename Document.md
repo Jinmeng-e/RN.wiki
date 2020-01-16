@@ -19,3 +19,19 @@
 - contect
 	- send e-mail
 	- call us
+
+## Profile Item
+- profile image
+	- download image by Profile Item data
+- title careers
+	- from item data
+- detail careers
+	- from item data
+
+## Project Item
+- Client Logo or Something
+	- download image by Profile Item data
+- title
+	- from item data
+- detail
+	- from item data
