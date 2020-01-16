@@ -11,16 +11,16 @@
 ## Details
 - intro
 - about us
-	- scroll [Profile Item](#p_id0) list
+	- scroll [Profile Item](##Profile Item) list
 	- show / hide detail of item
 - what we do
-	- scroll [Project Item](#p_id1) list
+	- scroll [Project Item](##Project Item) list
 	- show / hide detail of item
 - contect
 	- send e-mail
 	- call us
 
-## <div id="p_id0">Profile Item</div>
+## Profile Item
 - profile image
 	- download image by Profile Item data
 - title careers
@@ -28,7 +28,7 @@
 - detail careers
 	- from item data
 
-## <div id="p_id1">Project Item</div>
+## Project Item
 - Client Logo or Something
 	- download image by Profile Item data
 - title
