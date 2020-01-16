@@ -1,5 +1,5 @@
 # my RN project
-## About this project
+## About
 - Todo list
 	- Network
 		- downloading file and parse all data/ save data
